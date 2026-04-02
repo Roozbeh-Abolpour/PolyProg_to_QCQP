@@ -55,7 +55,7 @@ a quadratic equality is added to enforce correctness.
 Clone the repository and install in editable mode:
 
 ```bash
-git clone https://github.com/yourusername/PolyProg_to_QCQP.git
+git clone https://github.com/Roozbeh-Abolpour/PolyProg_to_QCQP.git
 cd PolyProg_to_QCQP
 pip install -e .
 ```
